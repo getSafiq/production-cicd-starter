@@ -1,0 +1,14 @@
+.git
+.github
+node_modules
+dist
+coverage
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+*.md
