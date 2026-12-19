@@ -1,0 +1,16 @@
+{
+  "name": "production-cicd-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node.js 22 app with /healthz demonstrating the starter CI workflow and distroless Dockerfile",
+  "main": "dist/server.js",
+  "scripts": {
+    "lint": "node --check src/server.js && node --check test/server.test.js",
+    "test": "node --test",
+    "build": "node -e \"const fs=require('fs'); fs.rmSync('dist',{recursive:true,force:true}); fs.mkdirSync('dist',{recursive:true}); fs.copyFileSync('src/server.js','dist/server.js');\"",
+    "start": "node dist/server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

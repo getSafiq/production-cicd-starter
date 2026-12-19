@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7
 # Hardened multi-stage Node.js 22 distroless Dockerfile (MIT Free Sample)
-# Full Production CI/CD & Deploy Kit: [GUMROAD_URL]
+# Full Production CI/CD & Deploy Kit: https://safiqster07.gumroad.com/l/production-cicd-deploy-kit
 
 ARG NODE_VERSION=22
 
